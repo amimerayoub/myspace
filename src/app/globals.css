@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+  --muted: #b0b0b0;
+  --glass: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #000000;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background: #000000;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.cinematic-background {
+  background:
+    radial-gradient(circle at 50% 12%, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03) 12%, rgba(0, 0, 0, 0) 24%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0) 26%),
+    linear-gradient(140deg, rgba(255, 255, 255, 0.08) 0 1px, rgba(0, 0, 0, 0) 1px 100%),
+    linear-gradient(220deg, rgba(255, 255, 255, 0.07) 0 1px, rgba(0, 0, 0, 0) 1px 100%),
+    #000000;
+  background-size: auto, auto, 100% 62%, 100% 58%, auto;
+  background-position: center top, center top, center bottom, center bottom, center;
+  background-repeat: no-repeat;
+}
+
+.cinematic-background::before {
+  content: "";
+  position: fixed;
+  inset: auto 0 0;
+  height: 42vh;
+  pointer-events: none;
+  background:
+    linear-gradient(170deg, rgba(0, 0, 0, 0) 0 42%, rgba(255, 255, 255, 0.07) 42.2% 42.8%, rgba(0, 0, 0, 0) 43%),
+    linear-gradient(190deg, rgba(0, 0, 0, 0) 0 48%, rgba(255, 255, 255, 0.06) 48.2% 48.8%, rgba(0, 0, 0, 0) 49%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0), #000000 72%);
+  opacity: 0.85;
+}
+
+.glass-panel {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(24px);
+}
+
+.section-shell {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.section-title {
+  letter-spacing: 0.28em;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .section-shell {
+    width: min(100% - 28px, 1180px);
+  }
+}
