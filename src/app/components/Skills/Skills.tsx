@@ -32,7 +32,7 @@ export function Skills() {
             </h2>
             <div className="mt-10 space-y-5">
               {group.skills.map((skill) => (
-                <p key={skill} className="border-b border-[rgba(255,255,255,0.12)] pb-4 text-sm uppercase tracking-[0.16em] text-[#B0B0B0] last:border-b-0 last:pb-0">
+                <p key={skill} className="border-b border-[rgba(255,255,255,0.12)] pb-4 text-sm uppercase tracking-[0.16em] text-[#B5B5B5] last:border-b-0 last:pb-0">
                   {skill}
                 </p>
               ))}
